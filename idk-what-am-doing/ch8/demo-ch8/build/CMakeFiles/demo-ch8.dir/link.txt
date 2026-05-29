@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/demo-ch8.dir/link.d "CMakeFiles/demo-ch8.dir/main.cpp.o" "CMakeFiles/demo-ch8.dir/TD8.cpp.o" -o demo-ch8

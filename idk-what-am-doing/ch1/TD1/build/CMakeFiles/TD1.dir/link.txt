@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/TD1.dir/link.d CMakeFiles/TD1.dir/main.cpp.o -o TD1

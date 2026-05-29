@@ -1,0 +1,3 @@
+/home/lain/Desktop/2A/prep-cpp/idk-what-am-doing/ch0/build/CMakeFiles/ch0.dir
+/home/lain/Desktop/2A/prep-cpp/idk-what-am-doing/ch0/build/CMakeFiles/edit_cache.dir
+/home/lain/Desktop/2A/prep-cpp/idk-what-am-doing/ch0/build/CMakeFiles/rebuild_cache.dir

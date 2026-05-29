@@ -1,0 +1,3 @@
+Nombre total de drones : 2
+Drones en vol :
+  - D1

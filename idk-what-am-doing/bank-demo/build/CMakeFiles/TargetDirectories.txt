@@ -1,0 +1,3 @@
+/home/lain/Desktop/2A/prep-cpp/idk-what-am-doing/bank-demo/build/CMakeFiles/bank-demo.dir
+/home/lain/Desktop/2A/prep-cpp/idk-what-am-doing/bank-demo/build/CMakeFiles/edit_cache.dir
+/home/lain/Desktop/2A/prep-cpp/idk-what-am-doing/bank-demo/build/CMakeFiles/rebuild_cache.dir

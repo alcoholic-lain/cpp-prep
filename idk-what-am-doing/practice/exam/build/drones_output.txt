@@ -1,0 +1,3 @@
+Drone_A
+Drone_B
+il y a 4 drone(s) on totale

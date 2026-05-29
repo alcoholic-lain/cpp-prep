@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/idk-what-am-doing.dir/link.d "CMakeFiles/idk-what-am-doing.dir/main.cpp.o" -o idk-what-am-doing
